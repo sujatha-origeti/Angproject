@@ -1,0 +1,10 @@
+<app-navbar></app-navbar>
+<app-register></app-register>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col" *ngFor="let p of product">
+    <div class="card">
+        <h1>{{p.productname}}</h1>
+    </div>
+    </div>
+</div>
+<app-footer></app-footer>
